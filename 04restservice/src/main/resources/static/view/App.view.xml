@@ -1,0 +1,7 @@
+<mvc:View 
+    controllerName="com.virat.controller.App" 
+    xmlns:mvc="sap.ui.core.mvc" 
+    xmlns="sap.m">
+    <App id="idApp">
+    </App>
+</mvc:View>

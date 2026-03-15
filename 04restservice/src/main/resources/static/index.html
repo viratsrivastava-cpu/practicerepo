@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <script
+        src="https://sapui5.hana.ondemand.com/resources/sap-ui-core.js"
+        data-sap-ui-libs="sap.m"
+        data-sap-ui-theme="sap_bluecrystal"
+        data-sap-ui-resourceroots='{
+            "com.virat": "./"
+        }'>
+    </script>
+
+    <script>
+        // Create the App container
+        var oView = sap.ui.view({
+            viewName: "com.virat.view.App",
+            type: "XML"
+        });
+
+        // Create the Main page
+        var oMain = sap.ui.view({
+            viewName: "com.virat.view.Main",
+            type: "XML"
+        });
+
+        // Add the page to the App container and place in body
+        oView.byId("idApp").addPage(oMain);
+        oView.placeAt("content");
+    </script>
+</head>
+
+<body class="sapUiBody">
+    <div id="content"></div>
+</body>
+</html>
